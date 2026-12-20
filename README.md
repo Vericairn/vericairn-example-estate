@@ -9,7 +9,6 @@ A real [Vericairn](https://github.com/Vericairn/vericairn) estate, created with 
 The records are canonical JSON under [`records/`](records/). The generated registers render them as Markdown, one file per revision:
 
 - **Work:** [`docs/registers/work/`](docs/registers/work/), the work orders and their placement in a release.
-- **Decisions:** [`docs/registers/decisions/`](docs/registers/decisions/).
 - **Releases:** [`docs/registers/releases/`](docs/registers/releases/).
 
 Records the registers don't render yet read directly as JSON: assignments (`records/assignment/`), the agent's attempts and results (`records/attempt/`, `records/result/`), reviews (`records/review/`), acceptances (`records/acceptance/`), the worker's runs and the checked pushes, pull requests and merges (`records/operation/`).
@@ -45,4 +44,4 @@ cd vericairn-example-estate
 ./bootstrap estate check
 ```
 
-A clone without the demonstration keys reads everything and signs nothing. The [check workflow](.github/workflows/check.yml) does the same cold start on Linux, macOS and Windows for every change, and the estate is upgraded with every Vericairn release. It pins [Vericairn 0.9.3](https://github.com/Vericairn/vericairn/releases/tag/v0.9.3), the current published release, which the bootstrap fetches and verifies.
+A clone without the demonstration keys reads everything and signs nothing. The [check workflow](.github/workflows/check.yml) does the same cold start on Linux, macOS and Windows for every change, and the estate is upgraded with every Vericairn release. It pins [Vericairn 0.9.6](https://github.com/Vericairn/vericairn/releases/tag/v0.9.6), the current published release, which the bootstrap fetches and verifies.

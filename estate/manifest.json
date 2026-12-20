@@ -6,20 +6,20 @@
   "recordFormat": 3,
   "vericairn": {
     "artifacts": {
-      "linux-arm64": "sha256:2a436567eb748ed5740ac31c6509943e0f2f427871d6b7958f58d6966a6d1514",
-      "linux-x64": "sha256:d22385960671e76565cbe90c2150cb7e2667c871984e7a2e8cbf110a63e570a4",
-      "osx-arm64": "sha256:d14e3eb6d59c1dcedd220f9f787615dfeccf0a7f721168cce38b1a21407e770d",
-      "osx-x64": "sha256:1b69528a6df7d181231897a458e82221632647d05b7965f1dfc88e5b5423cecc",
-      "win-arm64": "sha256:be3256440ce8ce9d5ea3a03900151478fd64a940f22fc3c5d229d48c1e74b825",
-      "win-x64": "sha256:4ab5da1cc29726276c77334bad52b5a69676199ea04841f0a264de1111eb63ba"
+      "linux-arm64": "sha256:d816cfeb2fa5353b26ef038da953f59acc20b34a2457722e372f86a8e6f9d8f1",
+      "linux-x64": "sha256:12ad1837d2c9f465ea63eb85bffdca4ea36118198c9ba57cc83bff74dd90cac1",
+      "osx-arm64": "sha256:4a24f206ea6a5c3dcfb4673e2d94e64ae02f937f73de9fcb5e810c7a13029298",
+      "osx-x64": "sha256:a211165edf0ad40c9cf94e572305c4719237fdc1ce1786d28acd8ab40c07ca82",
+      "win-arm64": "sha256:a47b4e6047edf52e3c3a32dbaf5e17a36d758cd8dab00fb8f87c49666d0ffd36",
+      "win-x64": "sha256:bb7fbd9a18ea9f11ad235a1c2cf807f0459e80537cfda731c6f29e345a93b23f"
     },
     "mode": "release",
     "release": {
-      "hash": "sha256:19a3165bb6d3dd052e8b6dcd121c9acacd1c732b207b9edcb1cf5d10bc2b46f7",
-      "id": "01M7D863B6ETN70H7H695HXP8S",
+      "hash": "sha256:32346bf16fa8cda14ebce94eb887c9822c70a85b695d5bfe5dc3d22a24c238eb",
+      "id": "01MA8F01XAGN5YJJJNA2JBP1A6",
       "type": "observation"
     },
     "repository": "Vericairn/vericairn",
-    "version": "0.9.3"
+    "version": "0.9.6"
   }
 }

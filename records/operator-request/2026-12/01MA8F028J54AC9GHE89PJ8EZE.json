@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-20T00:52:59Z",
+  "body": {
+    "action": "Review repository instruction files after the Vericairn upgrade.",
+    "askedBy": "01M6C3K49V7R6YXHJE04YRZ2MM",
+    "consequence": "Runs that use instruction files without reviews at their current hashes wait.",
+    "content": [
+      {
+        "hash": "sha256:5bc0a2ff9c5fe34c7fe8b3ae93de862b75410d3ec772e57db4026a00a47f41df",
+        "kind": "text",
+        "text": "No repository instruction files were found."
+      }
+    ],
+    "destination": "registered repository instruction files",
+    "kind": "action",
+    "recommendation": "Follow the remedy on any unavailable inventory line. Render each named or repaired commit with vericairn sources render-review <resource> --head <commit> --instructions. The migration author can replace unavailable or outdated lines with the exact inventory in a superseding request signed with an admitted presence-required device using vericairn records new operator-request --supersedes <request> --by <migration-author> --subject <migration-pin> --body <file>. Keep the pins and reviews for unchanged files when revising a completed upgrade's request. Record any missing passing reviews of the listed files with the reviewers' admitted presence-required devices from sessions with no outside-derived exposure, and close the request.",
+    "to": "01M6C3K49V7R6YXHJE04YRZ2MM",
+    "why": "Worker run admission requires signed human reviews of the exact instruction bytes. An unreconciled run from before 0.9.5 has no device inventory, so it can affect every signer. Preview with vericairn run reconcile --settled --check and wait until the recorded processes are gone. On the runtime's Mac with the Secure Enclave helper, use vericairn run reconcile --settled with an admitted device that verifies presence, created there without pairing using devices create after the runs started and unlisted by every open unconfined run. For the SDK, authenticate as a paired request device for the same person and use DeviceSignedRecords.ReconcileRunsWithPresenceAsync to sign with that same locally enrolled presence device. The SDK also accepts a verified Android presence signature for either form of reconciliation when no open unconfined run lists the device. Reconciliation in the Remote app is planned under REMOTE-13. On Linux and Windows, devices create cannot create a presence device. After reconciliation, record a new review of the named bytes."
+  },
+  "by": "01M6C3K49V7R6YXHJE04YRZ2MM",
+  "format": "vericairn.record/3",
+  "hash": "sha256:9214818455578a75df51d6c12d26c04e1b2bfe52cdb14673d42959747210755d",
+  "id": "01MA8F028J54AC9GHE89PJ8EZE",
+  "signatures": [
+    {
+      "algorithm": "ecdsa-p256-sha256",
+      "device": "01M6C3MGZ6M1DFF1DYRW8S710V",
+      "signature": "0hFuWzeXE7kgJZCrNkIz0y5TmHnFH-_NOacjAh_t7og-jh6y5wwJY_KfdXRMajyxKXGxGSDqoCpHk-TnfWPj0A"
+    }
+  ],
+  "subject": {
+    "hash": "sha256:547e39b5882814f508a2482223f39041eebe599295e31b655f3cf273c8fe8120",
+    "id": "01MA8F01Z897F7113AV382VSZS",
+    "type": "migration"
+  },
+  "type": "operator-request"
+}
