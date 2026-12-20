@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-20T00:52:59Z",
+  "body": {
+    "asOf": "2026-12-20T00:52:59Z",
+    "facts": {
+      "artifactHashes": [
+        "sha256:12ad1837d2c9f465ea63eb85bffdca4ea36118198c9ba57cc83bff74dd90cac1",
+        "sha256:1126fb13e31bc50727cbf213f9521c7e65773d487c7f7083df4f818b35a400d5",
+        "sha256:d816cfeb2fa5353b26ef038da953f59acc20b34a2457722e372f86a8e6f9d8f1",
+        "sha256:e126c356cd2366b6bc39c493f3eaa543500562959288cd9e43d98641086024a3",
+        "sha256:a211165edf0ad40c9cf94e572305c4719237fdc1ce1786d28acd8ab40c07ca82",
+        "sha256:1d492e59068ca32950c3ceb2e5eca8e277fbe8055fef1a8b5b54bc5750a30758",
+        "sha256:4a24f206ea6a5c3dcfb4673e2d94e64ae02f937f73de9fcb5e810c7a13029298",
+        "sha256:582b3ef82943700eac638d2d9fe8d0fb738c431692d3a3bdd559a0d46da665ee",
+        "sha256:bb7fbd9a18ea9f11ad235a1c2cf807f0459e80537cfda731c6f29e345a93b23f",
+        "sha256:dd8f5201b22fca9179c519eaf96321209fce3f709d4615ced5b1711e808b0094",
+        "sha256:a47b4e6047edf52e3c3a32dbaf5e17a36d758cd8dab00fb8f87c49666d0ffd36",
+        "sha256:9e651ceb36feddadbc51e58944fd252f5452439e2e7aad0cf7a1b3b24d3f7da4"
+      ],
+      "artifactNames": [
+        "vericairn-0.9.6-linux-x64.tar.gz",
+        "vericairn-workbench-0.9.6-linux-x64.tar.gz",
+        "vericairn-0.9.6-linux-arm64.tar.gz",
+        "vericairn-workbench-0.9.6-linux-arm64.tar.gz",
+        "vericairn-0.9.6-osx-x64.tar.gz",
+        "vericairn-workbench-0.9.6-osx-x64.tar.gz",
+        "vericairn-0.9.6-osx-arm64.tar.gz",
+        "vericairn-workbench-0.9.6-osx-arm64.tar.gz",
+        "vericairn-0.9.6-win-x64.zip",
+        "vericairn-workbench-0.9.6-win-x64.zip",
+        "vericairn-0.9.6-win-arm64.zip",
+        "vericairn-workbench-0.9.6-win-arm64.zip"
+      ],
+      "artifactPlatforms": [
+        "linux-x64",
+        "linux-x64",
+        "linux-arm64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-x64",
+        "osx-arm64",
+        "osx-arm64",
+        "win-x64",
+        "win-x64",
+        "win-arm64",
+        "win-arm64"
+      ],
+      "checksumsHash": "sha256:975363c84855dcddd6d6bbcfae78f1ed7bc85b29b963b8cf823e7ae9070b2c01",
+      "checksumsUrl": "https://github.com/Vericairn/vericairn/releases/download/v0.9.6/SHA256SUMS",
+      "commit": "a7320092a764e50f18d5da741cd27824983204ab",
+      "observer": "vericairn 0.9.6+a7320092a764e50f18d5da741cd27824983204ab",
+      "reads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "repository": "Vericairn/vericairn",
+      "signing": "unsigned developer build",
+      "tag": "v0.9.6",
+      "url": "https://github.com/Vericairn/vericairn/releases/tag/v0.9.6",
+      "verifiedPlatform": "osx-arm64",
+      "version": "0.9.6",
+      "writes": 3
+    },
+    "kind": "vericairn-release",
+    "limitations": [
+      "The builds are unsigned developer builds. Published hashes establish byte identity, not publisher signatures; only this machine's command-line archive was downloaded and verified."
+    ],
+    "summary": "Observed published Vericairn 0.9.6 and verified its osx-arm64 command-line archive."
+  },
+  "by": "01M6C3K49V7R6YXHJE04YRZ2MM",
+  "format": "vericairn.record/3",
+  "hash": "sha256:32346bf16fa8cda14ebce94eb887c9822c70a85b695d5bfe5dc3d22a24c238eb",
+  "id": "01MA8F01XAGN5YJJJNA2JBP1A6",
+  "signatures": [
+    {
+      "algorithm": "ecdsa-p256-sha256",
+      "device": "01M6C3MGZ6M1DFF1DYRW8S710V",
+      "signature": "BchAbs8TYFASCz4TUoF0pQUFzZ5R26do9zGIK_-eLddhYZED1G5lB8HO5bx64rDcJbDD7Nn9BwU_v4x-A0K5ew"
+    }
+  ],
+  "subject": {
+    "hash": "sha256:071700d35072e8b2b37dc949ca13d15575355cabca538c4b7b01989c65f23b1b",
+    "id": "01M6C3PTZ59BAK66A0EN09KJ4K",
+    "type": "estate"
+  },
+  "type": "observation"
+}

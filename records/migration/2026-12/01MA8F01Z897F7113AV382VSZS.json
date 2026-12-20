@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-20T00:52:59Z",
+  "body": {
+    "changes": [
+      "estate/manifest.json pinned to release 0.9.6 with the artifact hashes of release 01MA8F01XAGN5YJJJNA2JBP1A6",
+      "One operator request records the repository instruction-file inventory for human review.",
+      "restore point 01MA8F01Z5TJMHGXAG7ZSJMPGY: this machine's local state, inventory sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945, kept on the machine that applied the upgrade; readability by release 0.9.3: one-way"
+    ],
+    "fromFormat": 3,
+    "fromPin": "release 0.9.3",
+    "migrations": [],
+    "release": "01MA8F01XAGN5YJJJNA2JBP1A6",
+    "toFormat": 3,
+    "toPin": "release 0.9.6"
+  },
+  "by": "01M6C3K49V7R6YXHJE04YRZ2MM",
+  "format": "vericairn.record/3",
+  "hash": "sha256:547e39b5882814f508a2482223f39041eebe599295e31b655f3cf273c8fe8120",
+  "id": "01MA8F01Z897F7113AV382VSZS",
+  "signatures": [
+    {
+      "algorithm": "ecdsa-p256-sha256",
+      "device": "01M6C3MGZ6M1DFF1DYRW8S710V",
+      "signature": "EAjdcbuLngQQhDDrL0fD6ms_grCsjU6zkrrxso4ooqrt6E81XseRMw77CqAnXi70LwJdZQUj8d_qd1JnrbNQTw"
+    }
+  ],
+  "subject": {
+    "hash": "sha256:32346bf16fa8cda14ebce94eb887c9822c70a85b695d5bfe5dc3d22a24c238eb",
+    "id": "01MA8F01XAGN5YJJJNA2JBP1A6",
+    "type": "observation"
+  },
+  "type": "migration"
+}
