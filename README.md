@@ -13,7 +13,7 @@ The records are canonical JSON under [`records/`](records/). The generated regis
 
 Records the registers don't render yet read directly as JSON: assignments (`records/assignment/`), the agent's attempts and results (`records/attempt/`, `records/result/`), reviews (`records/review/`), acceptances (`records/acceptance/`), the worker's runs and the checked pushes, pull requests and merges (`records/operation/`).
 
-A few records also cite evidence on GitHub, outside the estate. GitHub keeps the app's workflow logs only for a limited time: the release run those records cite no longer answers, and the checks on pull requests 2 and 3 no longer show. The draft release's link stopped answering when the release was published. The records themselves, the [published release](https://github.com/Vericairn/vericairn-example-app/releases/tag/v0.1.0) and its checksums are the lasting evidence.
+A few records also cite evidence on GitHub, outside the estate. GitHub keeps the app's workflow logs only for a limited time, and some of that evidence is now gone: the release run those records cite and the draft release's link no longer answer, and the checks on pull requests 2 and 3 and on their two merge commits no longer show. The lasting evidence is the records themselves, the `v0.1.0` tag, which points at the release's reviewed commit, and the checksums published with the [v0.1.0 release](https://github.com/Vericairn/vericairn-example-app/releases/tag/v0.1.0).
 
 ## By domain
 
